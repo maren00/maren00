@@ -6,7 +6,7 @@ Data scientist specialising in **computer vision**, based in Barcelona. I like p
 
 | Project | What it does |
 |---|---|
-| **[Coronary artery labeling](https://github.com/maren00/coronary-artery-labeling)** | In collaboration with **Hospital de la Santa Creu i Sant Pau**. Names the 18 standard segments of the coronary arteries in cardiac CT, with a dataset validated by clinical experts. Compares anatomical rules, machine learning, GraphSAGE and nnU-Net. |
+| **[Coronary artery labeling](https://github.com/maren00/coronary-artery-labeling)** | In collaboration with **Hospital de la Santa Creu i Sant Pau**. Names the 18 standard segments of the coronary arteries in cardiac CT, with a dataset validated by clinical experts. Compares anatomical rules, machine learning, GraphSAGE and nnU-Net. The dataset was used in a [paper at STACOM 2025](https://doi.org/10.1007/978-3-032-17734-6_2). |
 | [Museum painting retrieval](https://github.com/maren00/museum-painting-retrieval) | Finds which of 287 museum paintings appear in a photo, and says when a painting is not in the collection. Colour, texture, SIFT and RANSAC, no training. |
 | [Variational image editing](https://github.com/maren00/variational-image-editing) | Colorization, in-painting, seamless cloning and segmentation as energy minimization, from the equations to the solvers. |
 
@@ -24,6 +24,10 @@ Data scientist specialising in **computer vision**, based in Barcelona. I like p
 | Project | What it does |
 |---|---|
 | [3D renderer in C++](https://github.com/maren00/cpp-3d-renderer) | From drawing lines on a framebuffer to a software 3D pipeline and OpenGL shaders. |
+
+## Publication
+
+C. Acebes, A. Galdran, A. H. Moustafa, **M. Clapers**, O. Camara. [A Clinically-Informed Benchmark for Topology-Aware Coronary Artery Segmentation](https://doi.org/10.1007/978-3-032-17734-6_2). STACOM 2025, Springer LNCS, 2026.
 
 ## Tools
 
